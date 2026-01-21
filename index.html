@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RobuxChi 🇨🇱 | Plataforma Premium de Robux en Chile</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; scroll-behavior: smooth; }
+        .hero-pattern {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url('robux1.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(12px); }
+        
+        .modal { display: none; position: fixed; inset: 0; z-index: 60; background: rgba(15, 23, 42, 0.85); backdrop-filter: blur(6px); align-items: center; justify-content: center; padding: 1rem; }
+        .modal-active { display: flex; animation: fadeIn 0.3s ease; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        .range-card {
+            -webkit-appearance: none;
+            width: 100%; height: 6px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 5px; outline: none;
+        }
+        .range-card::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 20px; height: 20px;
+            background: white; border-radius: 50%;
+            cursor: pointer; box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+        
+        .legal-text h4 { font-weight: 800; color: #1e293b; margin-top: 1.5rem; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em; }
+        .legal-text p { margin-top: 0.5rem; line-height: 1.6; color: #475569; }
+        
+        /* Efecto para Instagram */
+        .instagram-gradient {
+            background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900">
+
+    <nav class="fixed w-full z-50 glass-nav border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <img src="robuxchilogo.jpg" alt="Logo" class="h-10 w-auto rounded-lg">
+                <span class="text-2xl font-extrabold tracking-tighter text-blue-900">ROBUX<span class="text-red-600">CHI</span></span>
+            </div>
+            
+            <div class="hidden md:flex gap-8 font-semibold text-slate-600">
+                <a href="#inicio" class="hover:text-blue-700 transition">Inicio</a>
+                <a href="#precios" class="hover:text-blue-700 transition">Precios</a>
+                <a href="https://www.instagram.com/robuxchi" target="_blank" class="flex items-center gap-1 hover:opacity-70 transition">
+                    <i class="fab fa-instagram text-pink-600"></i> Instagram
+                </a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button onclick="toggleTyC()" class="hidden sm:block text-[10px] font-bold text-slate-400 hover:text-blue-600 underline uppercase tracking-widest">Términos</button>
+                <a href="#precios" class="bg-blue-700 text-white px-5 py-2.5 rounded-xl font-bold transition text-sm shadow-lg shadow-blue-200">Comprar</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero-pattern h-[80vh] flex items-center justify-center text-center text-white px-4 pt-20">
+        <div class="max-w-4xl animate__animated animate__fadeIn">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">Robux Premium <span class="text-blue-400 underline decoration-red-500">en Chile.</span></h1>
+            <p class="text-xl text-slate-200 mb-10 max-w-2xl mx-auto">10% de descuento real. Entregas garantizadas vía Gamepass.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#precios" class="bg-red-600 hover:bg-red-700 px-10 py-4 rounded-2xl font-bold text-lg transition transform hover:scale-105">Ver Packs</a>
+                <a href="https://www.instagram.com/robuxchi" target="_blank" class="bg-white/10 backdrop-blur-md border border-white/20 px-10 py-4 rounded-2xl font-bold text-lg hover:bg-white/20 transition flex items-center justify-center gap-3">
+                    <i class="fab fa-instagram"></i> Síguenos
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="como-funciona" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-extrabold text-blue-900 mb-16 italic uppercase tracking-tighter">Venta Segura 2026</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-left">
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
+                    <span class="text-blue-600 font-black text-4xl block mb-4">01</span>
+                    <h3 class="font-bold text-lg text-slate-800">Selección</h3>
+                    <p class="text-sm text-slate-500 mt-2">Elige el pack con 10% de ahorro incluido.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
+                    <span class="text-blue-600 font-black text-4xl block mb-4">02</span>
+                    <h3 class="font-bold text-lg text-slate-800">Depósito</h3>
+                    <p class="text-sm text-slate-500 mt-2">Transfiere a Cuenta RUT o PayPal y envía captura.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
+                    <span class="text-blue-600 font-black text-4xl block mb-4">03</span>
+                    <h3 class="font-bold text-lg text-slate-800">Gamepass</h3>
+                    <p class="text-sm text-slate-500 mt-2">Configura tu pase con el 30% adicional obligatorio.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
+                    <span class="text-blue-600 font-black text-4xl block mb-4">04</span>
+                    <h3 class="font-bold text-lg text-slate-800">Entrega</h3>
+                    <p class="text-sm text-slate-500 mt-2">Recibe tus Robux como saldo pendiente al instante.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="precios" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                <div class="bg-slate-50 border border-slate-200 p-8 rounded-3xl text-center">
+                    <p class="text-2xl font-black text-blue-900">500 R$</p>
+                    <div class="text-4xl font-black text-blue-600 mt-4">$4.950</div>
+                    <button onclick="abrirModal('500 Robux', 4950)" class="w-full mt-6 bg-slate-900 text-white py-3 rounded-xl font-bold hover:bg-blue-700 transition">Comprar</button>
+                </div>
+                <div class="bg-white border-4 border-blue-600 p-8 rounded-3xl text-center shadow-2xl scale-105">
+                    <p class="text-2xl font-black text-blue-900">1.000 R$</p>
+                    <div class="text-4xl font-black text-blue-600 mt-4">$9.810</div>
+                    <button onclick="abrirModal('1.000 Robux', 9810)" class="w-full mt-6 bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-blue-700 transition">Comprar</button>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-8 rounded-3xl text-center">
+                    <p class="text-2xl font-black text-blue-900">2.000 R$</p>
+                    <div class="text-4xl font-black text-blue-600 mt-4">$19.710</div>
+                    <button onclick="abrirModal('2.000 Robux', 19710)" class="w-full mt-6 bg-slate-900 text-white py-3 rounded-xl font-bold hover:bg-blue-700 transition">Comprar</button>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-8 rounded-3xl text-center">
+                    <p class="text-2xl font-black text-blue-900">5.250 R$</p>
+                    <div class="text-4xl font-black text-blue-600 mt-4">$49.410</div>
+                    <button onclick="abrirModal('5.250 Robux', 49410)" class="w-full mt-6 bg-slate-900 text-white py-3 rounded-xl font-bold hover:bg-blue-700 transition">Comprar</button>
+                </div>
+            </div>
+
+            <div class="max-w-2xl mx-auto bg-slate-900 rounded-[40px] p-10 text-white shadow-2xl">
+                <h3 class="text-2xl font-black text-center mb-8">Personalizado (-10%)</h3>
+                <input id="customRange" type="range" min="500" max="15000" step="100" value="500" class="range-card mb-8">
+                <div class="flex justify-between items-center bg-white/5 p-6 rounded-2xl mb-6">
+                    <div>
+                        <span class="text-[10px] font-bold text-blue-400 uppercase tracking-widest">Recibes</span>
+                        <p id="customRobuxLabel" class="text-3xl font-black">500 R$</p>
+                    </div>
+                    <div class="text-right">
+                        <span class="text-[10px] font-bold text-green-400 uppercase tracking-widest">Pagas</span>
+                        <p id="customPriceLabel" class="text-3xl font-black text-green-400">$4.950</p>
+                    </div>
+                </div>
+                <button onclick="comprarPersonalizado()" class="w-full bg-white text-slate-900 py-4 rounded-2xl font-black text-lg hover:bg-blue-50 transition">SOLICITAR CARGA</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="ahorro" class="py-24 bg-slate-50 border-y">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-black text-slate-800 mb-12 uppercase italic">Ahorro Real</h2>
+            <div class="bg-white p-10 rounded-[40px] shadow-xl border border-slate-200">
+                <input id="rangeInput" type="range" min="500" max="15000" step="100" value="1000" class="w-full h-4 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-blue-700 mb-8">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div><p id="calcRobux" class="text-3xl font-black text-slate-800">1.000 R$</p></div>
+                    <div><p id="calcOfficial" class="text-xl font-bold text-red-400 line-through">$10.900</p></div>
+                    <div class="bg-green-50 p-6 rounded-3xl">
+                        <p id="calcChi" class="text-3xl font-black text-green-700">$9.810</p>
+                        <p id="calcSave" class="text-green-600 font-bold text-[10px] mt-2 uppercase tracking-widest">Ahorras $1.090</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white text-center">
+        <h2 class="text-2xl font-black mb-8 italic uppercase tracking-tighter">Únete a nuestra Comunidad</h2>
+        <a href="https://www.instagram.com/robuxchi" target="_blank" class="inline-flex flex-col items-center group">
+            <div class="w-20 h-20 bg-gradient-to-tr from-yellow-400 via-pink-600 to-purple-600 rounded-[22px] flex items-center justify-center text-white text-4xl shadow-lg group-hover:scale-110 transition duration-300">
+                <i class="fab fa-instagram"></i>
+            </div>
+            <span class="mt-4 font-extrabold text-slate-800 text-lg">@robuxchi</span>
+            <span class="text-slate-400 text-sm">Sorteos y novedades diarias</span>
+        </a>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-500 py-16 text-center text-sm border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="text-slate-200 font-black text-2xl mb-6 tracking-tighter italic">ROBUXCHI<span class="text-red-600">CHILE</span></p>
+            
+            <div class="flex justify-center gap-6 mb-8">
+                <a href="https://www.instagram.com/robuxchi" target="_blank" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-white/20 transition">
+                    <i class="fab fa-instagram text-white text-lg"></i>
+                </a>
+                <a href="https://wa.me/56956154862" target="_blank" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-white/20 transition">
+                    <i class="fab fa-whatsapp text-white text-lg"></i>
+                </a>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-6 mb-8 uppercase text-[10px] font-bold tracking-widest">
+                <a href="#inicio" class="hover:text-white transition">Inicio</a>
+                <a href="#precios" class="hover:text-white transition">Tarifas</a>
+                <button onclick="toggleTyC()" class="hover:text-white transition underline">Términos Legales</button>
+            </div>
+            <p class="max-w-md mx-auto opacity-40">RobuxChi es un servicio independiente. Roblox es propiedad de Roblox Corp. 2026</p>
+        </div>
+    </footer>
+
+    <div id="modalCompra" class="modal">
+        <div class="bg-white w-full max-w-lg rounded-[32px] overflow-hidden shadow-2xl">
+            <div class="bg-slate-900 p-6 text-white flex justify-between items-center">
+                <h2 class="font-bold uppercase tracking-widest">Finalizar Orden</h2>
+                <button onclick="cerrarModal()" class="material-symbols-outlined">close</button>
+            </div>
+            <form id="formVenta" class="p-8 space-y-4">
+                <div class="bg-slate-50 p-6 rounded-2xl border-2 border-dashed border-slate-200 text-center">
+                    <p id="packNombre" class="text-2xl font-black text-slate-800">1.000 Robux</p>
+                    <p id="packPrecio" class="text-xl font-bold text-blue-600">$9.810 CLP</p>
+                </div>
+                <input type="text" id="usuario" required placeholder="Usuario de Roblox" class="w-full p-4 rounded-xl bg-slate-50 border border-slate-200 outline-none focus:ring-2 focus:ring-blue-500">
+                <input type="tel" id="whatsapp" required placeholder="WhatsApp +569..." class="w-full p-4 rounded-xl bg-slate-50 border border-slate-200 outline-none">
+                <div class="p-4 bg-blue-50 rounded-xl border border-blue-100 text-[10px] text-blue-800">
+                    <p class="font-bold mb-1 uppercase tracking-widest italic text-center">Depósito: Juan Carlos Duran | 20.728.236-7 | BancoEstado (Cta RUT)</p>
+                </div>
+                <div class="flex items-start gap-3 p-2 bg-slate-50 rounded-xl border">
+                    <input type="checkbox" id="checkTyc" required class="mt-1 h-4 w-4 rounded border-gray-300 text-blue-600 cursor-pointer">
+                    <label for="checkTyc" class="text-[9px] text-slate-500 uppercase font-bold leading-tight">
+                        He leído los <button type="button" onclick="toggleTyC()" class="text-blue-600 underline">Términos Profesionales</button> (+30% Gamepass / Sin devoluciones tras 7 días).
+                    </label>
+                </div>
+                <button type="submit" class="w-full bg-blue-700 hover:bg-blue-800 text-white py-4 rounded-2xl font-black text-lg shadow-xl transition">COMPRAR Y ENVIAR COMPROBANTE</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="modalTyC" class="modal">
+        <div class="bg-white w-full max-w-2xl rounded-[32px] overflow-hidden shadow-2xl flex flex-col">
+            <div class="bg-slate-900 p-8 text-white">
+                <h2 class="text-2xl font-black uppercase tracking-tighter italic">Términos y Condiciones Legales</h2>
+                <p class="text-slate-400 text-xs mt-2 uppercase tracking-widest">RobuxChi Oficial Chile - 2026</p>
+            </div>
+            
+            <div class="p-10 overflow-y-auto max-h-[50vh] legal-text">
+                <div class="p-4 bg-red-50 border border-red-100 rounded-xl text-red-700 text-xs font-bold mb-6 italic">
+                    ⚠ ADVERTENCIA: RobuxChi no se responsabiliza por estafas de terceros. El único contacto es este sitio y nuestro Instagram oficial @robuxchi.
+                </div>
+                <h4>1. Operación vía Gamepass</h4>
+                <p>El cliente debe poseer un Gamepass configurado con un **30% adicional** al monto comprado para absorber la comisión de Roblox y recibir el saldo neto.</p>
+                <h4>2. Verificación de Pago</h4>
+                <p>La carga se procesará tras enviar la captura del depósito (Cta RUT o PayPal) al WhatsApp oficial.</p>
+                <h4>3. Política de Reembolso</h4>
+                <p>No se admiten devoluciones tras 7 días de la compra. Una vez entregado el saldo, la transacción es final.</p>
+                <h4>4. Seguridad</h4>
+                <p>Nunca pedimos contraseñas. Solo necesitamos tu usuario público.</p>
+            </div>
+            <div class="p-6 bg-slate-50 border-t flex justify-center">
+                <button onclick="toggleTyC()" class="bg-slate-900 text-white px-12 py-3 rounded-full font-bold shadow-lg hover:bg-blue-700 transition">ACEPTAR TÉRMINOS</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const MI_WHATSAPP = "56956154862";
+        const fmt = new Intl.NumberFormat('es-CL', { style: 'currency', currency: 'CLP', minimumFractionDigits: 0 });
+
+        const DATA_POINTS = [
+            { r: 500, off: 5500 }, 
+            { r: 1000, off: 10900 },
+            { r: 2000, off: 21900 },
+            { r: 5250, off: 54900 },
+            { r: 11000, off: 109900 }
+        ];
+
+        function interpolarOficial(valor) {
+            for (let i = 0; i < DATA_POINTS.length - 1; i++) {
+                let p1 = DATA_POINTS[i], p2 = DATA_POINTS[i+1];
+                if (valor >= p1.r && valor <= p2.r) {
+                    return Math.round((p1.off + ((valor - p1.r) * (p2.off - p1.off) / (p2.r - p1.r))) / 10) * 10;
+                }
+            }
+            return Math.round((valor * 10.45) / 10) * 10;
+        }
+
+        function actualizarUI(valor, idRobux, idOff, idChi, idSave) {
+            const off = interpolarOficial(valor);
+            const chi = Math.round((off * 0.9) / 10) * 10; 
+            if(idRobux) document.getElementById(idRobux).innerText = valor.toLocaleString() + ' R$';
+            if(idChi) document.getElementById(idChi).innerText = fmt.format(chi);
+            if(idOff) document.getElementById(idOff).innerText = fmt.format(off);
+            if(idSave) document.getElementById(idSave).innerText = 'Ahorras ' + fmt.format(off - chi);
+        }
+
+        document.getElementById('rangeInput').addEventListener('input', (e) => actualizarUI(parseInt(e.target.value), 'calcRobux', 'calcOfficial', 'calcChi', 'calcSave'));
+        document.getElementById('customRange').addEventListener('input', (e) => actualizarUI(parseInt(e.target.value), 'customRobuxLabel', null, 'customPriceLabel', null));
+
+        const modal = document.getElementById('modalCompra');
+        const modalTyC = document.getElementById('modalTyC');
+        let packSel = "", precioSel = 0;
+
+        function abrirModal(nombre, precio) {
+            packSel = nombre; precioSel = precio;
+            document.getElementById('packNombre').innerText = nombre;
+            document.getElementById('packPrecio').innerText = fmt.format(precio);
+            modal.classList.add('modal-active');
+        }
+
+        function cerrarModal() { modal.classList.remove('modal-active'); }
+        function toggleTyC() { modalTyC.classList.toggle('modal-active'); }
+
+        function comprarPersonalizado() {
+            const valor = parseInt(document.getElementById('customRange').value);
+            const off = interpolarOficial(valor);
+            const precio = Math.round((off * 0.9) / 10) * 10;
+            abrirModal(`${valor.toLocaleString()} Robux`, precio);
+        }
+
+        document.getElementById('formVenta').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const msg = `*ORDEN FORMAL ROBUXCHI*%0A*Pack:* ${packSel}%0A*Costo:* ${fmt.format(precioSel)}%0A*Usuario:* ${document.getElementById('usuario').value}%0A*WhatsApp:* ${document.getElementById('whatsapp').value}%0A%0A_Acepto términos legales y configuración de Gamepass (+30%)._`;
+            window.open(`https://wa.me/${MI_WHATSAPP}?text=${msg}`, '_blank');
+            cerrarModal();
+        });
+
+        actualizarUI(1000, 'calcRobux', 'calcOfficial', 'calcChi', 'calcSave');
+    </script>
+</body>
+</html>
